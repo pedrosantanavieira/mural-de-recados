@@ -19,8 +19,8 @@ botao.addEventListener("click", async function(event) {
     divResultado.style.color = "black";
     divResultado.style.border = "none";
         try {
-        const url = 'http://localhost:3000/comentarios';
-        const resposta = await fetch(url, {
+        const url = 'https://api-mural-de-recados.onrender.com/comentarios';
+        const resposta = await fetch(url,
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ comentario: comentario })
